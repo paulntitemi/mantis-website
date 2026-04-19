@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Màntis — mmWave Radar Navigation Glasses</title>
+  <meta name="description" content="Meet Màntis — the world's smartest navigation wearable. Powered by 60GHz mmWave radar and on-device AI, Màntis redefines independent navigation for the visually impaired.">
+  <meta property="og:title" content="Màntis Navigation Glasses">
+  <meta property="og:description" content="Navigate the world. Eyes open or closed. 60GHz mmWave radar navigation glasses for the visually impaired.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- GSAP + ScrollTrigger (same as Dandy) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">Màntis</a>
+      <nav class="header__nav" id="headerNav">
+        <ul class="main-nav">
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#specs">Specs</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="#get-started" class="dandy-button dandy-button_header">Get Early Access</a>
+        <button class="header__burger" id="headerBurger" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero hero_style-scanner" id="hero">
+    <div class="hero__container">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Introducing Màntis</p>
+          <h1 class="hero__title">Navigate the world. <span class="text-accent">Eyes open or closed.</span></h1>
+          <p class="hero__desc">Powered by 60GHz mmWave radar and on-device AI, Màntis redefines independent navigation for the visually impaired — with zero cameras and total privacy.</p>
+          <div class="hero__cta-group">
+            <a href="#get-started" class="dandy-button dandy-button_primary">Join the Waitlist</a>
+            <a href="#technology" class="dandy-button dandy-button_outline">How It Works</a>
+          </div>
+          <div class="hero__metric">
+            <div class="hero__metric-value">5m</div>
+            <div class="hero__metric-label">obstacle detection range<br>with millimetre precision</div>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__media-glow"></div>
+          <div class="hero__media-wrapper" id="heroMediaWrapper">
+            <img src="/Màntis.png" alt="Màntis navigation glasses" class="hero__media-img active" id="heroImgStandard" draggable="false">
+            <img src="/Mantis Pro.png" alt="Màntis Pro navigation glasses" class="hero__media-img" id="heroImgPro" draggable="false">
+          </div>
+          <div class="hero__variant-toggle">
+            <button class="variant-pill active" data-variant="standard">Màntis</button>
+            <button class="variant-pill" data-variant="pro">Màntis Pro</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section class="stats-bar">
+    <div class="stats-bar__inner">
+      <div class="stats-bar__item">
+        <span class="stats-bar__number">60GHz</span>
+        <span class="stats-bar__label">mmWave Radar</span>
+      </div>
+      <div class="stats-bar__divider"></div>
+      <div class="stats-bar__item">
+        <span class="stats-bar__number">0</span>
+        <span class="stats-bar__label">Cameras</span>
+      </div>
+      <div class="stats-bar__divider"></div>
+      <div class="stats-bar__item">
+        <span class="stats-bar__number">100%</span>
+        <span class="stats-bar__label">Privacy</span>
+      </div>
+      <div class="stats-bar__divider"></div>
+      <div class="stats-bar__item">
+        <span class="stats-bar__number">&lt;35g</span>
+        <span class="stats-bar__label">Weight</span>
+      </div>
+      <div class="stats-bar__divider"></div>
+      <div class="stats-bar__item">
+        <span class="stats-bar__number">8hrs</span>
+        <span class="stats-bar__label">Battery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTRO / DESCRIPTION ===== -->
+  <section class="intro" id="technology">
+    <div class="container">
+      <div class="intro__content anim-fade-up">
+        <p class="section-eyebrow">The Technology</p>
+        <h2 class="intro__title">The world's smartest<br>navigation wearable.</h2>
+        <p class="intro__desc">Trained on thousands of real-world environments, the Màntis radar engine maps your surroundings in real-time — no cameras, no visual processing, no compromises. Just pure spatial awareness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHARTS / COMPARISON ===== -->
+  <section class="charts" id="comparison">
+    <div class="container">
+      <div class="charts__header anim-fade-up">
+        <p class="section-eyebrow">Comparison</p>
+        <h2 class="charts__title">How Màntis compares.</h2>
+        <p class="charts__subtitle">Traditional camera-based aids vs. mmWave radar sensing.</p>
+      </div>
+      <div class="charts__table anim-fade-up">
+        <!-- Header row -->
+        <div class="charts__table-row charts__table-row_header">
+          <div class="charts__table-cell charts__table-cell_label"></div>
+          <div class="charts__table-cell charts__table-cell_highlight">
+            <span class="charts__badge">Màntis</span>
+          </div>
+          <div class="charts__table-cell">Camera-Based Aids</div>
+        </div>
+        <!-- Data rows -->
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">Works in total darkness</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">Complete privacy (no image capture)</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">Weather resistant operation</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">No visual processing lag</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">Detects glass &amp; transparent surfaces</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">On-device processing (no cloud)</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+        <div class="charts__table-row">
+          <div class="charts__table-cell charts__table-cell_label">Looks like normal sunglasses</div>
+          <div class="charts__table-cell charts__table-cell_highlight"><span class="icon-check"></span></div>
+          <div class="charts__table-cell"><span class="icon-cross"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT EXPLORER (Annotated) ===== -->
+  <section class="explorer-section">
+    <div class="container">
+      <div class="explorer__header anim-fade-up">
+        <p class="section-eyebrow">Product</p>
+        <h2 class="explorer__title">Every detail, engineered.</h2>
+        <p class="explorer__subtitle">Hover over the hotspots to explore what powers Màntis.</p>
+      </div>
+      <div class="explorer anim-fade-up" id="explorer">
+        <div class="explorer__glow"></div>
+        <div class="explorer__img-wrap" id="explorerImgWrap">
+          <img src="/Màntis.png" alt="Màntis annotated" class="explorer__img" draggable="false">
+          <!-- Hotspots -->
+          <div class="hotspot" style="top: 40%; right: 10%;">
+            <span class="hotspot__ring"></span>
+            <span class="hotspot__dot"></span>
+            <div class="hotspot__card hotspot__card_top">
+              <strong>mmWave Radar Array</strong>
+              <span>60GHz FMCW radar provides 5m obstacle detection with millimetre accuracy across all lighting and weather.</span>
+            </div>
+          </div>
+          <div class="hotspot" style="top: 50%; right: 0%;">
+            <span class="hotspot__ring"></span>
+            <span class="hotspot__dot"></span>
+            <div class="hotspot__card hotspot__card_left">
+              <strong>Bone Conduction Audio</strong>
+              <span>Spatial audio through bone conduction — hear navigation cues without blocking ambient sounds.</span>
+            </div>
+          </div>
+          <div class="hotspot" style="top: 36%; left: 12%;">
+            <span class="hotspot__ring"></span>
+            <span class="hotspot__dot"></span>
+            <div class="hotspot__card hotspot__card_right">
+              <strong>AI Processing Unit</strong>
+              <span>On-device neural engine for real-time obstacle classification and route planning. Zero cloud dependency.</span>
+            </div>
+          </div>
+          <div class="hotspot" style="top: 65%; left: 38%;">
+            <span class="hotspot__ring"></span>
+            <span class="hotspot__dot"></span>
+            <div class="hotspot__card hotspot__card_top">
+              <strong>Obstacle Detection Field</strong>
+              <span>120° wide detection cone identifies obstacles, drop-offs, and moving objects up to 5 metres ahead.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SWITCHBACK FEATURES ===== -->
+  <section class="switchback" id="features">
+    <div class="container">
+
+      <!-- Feature 1: Radar Sensing -->
+      <div class="switchback__item anim-fade-up">
+        <div class="switchback__item-media">
+          <div class="switchback__visual switchback__visual_radar">
+            <div class="radar">
+              <div class="radar__sweep"></div>
+              <div class="radar__ring radar__ring_1"></div>
+              <div class="radar__ring radar__ring_2"></div>
+              <div class="radar__ring radar__ring_3"></div>
+              <div class="radar__dot" style="top:28%;left:62%"></div>
+              <div class="radar__dot" style="top:58%;left:32%"></div>
+              <div class="radar__dot" style="top:38%;left:78%"></div>
+              <div class="radar__center"></div>
+            </div>
+          </div>
+        </div>
+        <div class="switchback__item-content">
+          <p class="section-eyebrow">Sense Everything</p>
+          <h3 class="switchback__item-title">60GHz mmWave radar.<br>No cameras. Fully private.</h3>
+          <p class="switchback__item-desc">The mmWave radar array continuously scans your environment, detecting obstacles, people, terrain changes, and even transparent surfaces like glass doors — all without capturing a single image.</p>
+          <ul class="switchback__list">
+            <li>5-metre detection range</li>
+            <li>Works in total darkness</li>
+            <li>Rain, fog, and snow resistant</li>
+            <li>Detects glass and transparent surfaces</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Feature 2: Spatial Audio -->
+      <div class="switchback__item switchback__item_reversed anim-fade-up">
+        <div class="switchback__item-media">
+          <div class="switchback__visual switchback__visual_audio">
+            <div class="audio-vis">
+              <div class="audio-vis__wave audio-vis__wave_1"></div>
+              <div class="audio-vis__wave audio-vis__wave_2"></div>
+              <div class="audio-vis__wave audio-vis__wave_3"></div>
+              <div class="audio-vis__icon">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <circle cx="40" cy="32" r="14" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M26 48c0 0 4 12 14 12s14-12 14-12" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="22" cy="36" r="4.5" fill="var(--accent)" opacity="0.85"/>
+                  <circle cx="58" cy="36" r="4.5" fill="var(--accent)" opacity="0.85"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="switchback__item-content">
+          <p class="section-eyebrow">Hear The World</p>
+          <h3 class="switchback__item-title">Bone conduction audio.<br>Spatial awareness cues.</h3>
+          <p class="switchback__item-desc">Bone conduction transducers deliver precise directional audio cues while keeping your ears completely open to the environment. Sounds come from the direction of the obstacle — creating an intuitive audio map.</p>
+          <ul class="switchback__list">
+            <li>Directional spatial audio</li>
+            <li>Ears remain fully open</li>
+            <li>Adjustable alert intensity</li>
+            <li>Voice navigation mode</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Feature 3: AI Navigation -->
+      <div class="switchback__item anim-fade-up">
+        <div class="switchback__item-media">
+          <div class="switchback__visual switchback__visual_ai">
+            <div class="ai-vis">
+              <div class="ai-vis__grid"></div>
+              <div class="ai-vis__path"></div>
+              <div class="ai-vis__node ai-vis__node_1"></div>
+              <div class="ai-vis__node ai-vis__node_2"></div>
+              <div class="ai-vis__node ai-vis__node_3"></div>
+              <div class="ai-vis__pulse"></div>
+            </div>
+          </div>
+        </div>
+        <div class="switchback__item-content">
+          <p class="section-eyebrow">AI Navigation</p>
+          <h3 class="switchback__item-title">Real-time obstacle mapping.<br>Route guidance on device.</h3>
+          <p class="switchback__item-desc">The on-device AI engine continuously builds a 3D map of your environment, classifying obstacles by type and urgency. Approaching a kerb? Overhanging branch? Moving cyclist? Màntis knows the difference.</p>
+          <ul class="switchback__list">
+            <li>Instant obstacle classification</li>
+            <li>Drop-off and stair detection</li>
+            <li>Moving object tracking</li>
+            <li>Turn-by-turn route guidance</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Feature 4: Design -->
+      <div class="switchback__item switchback__item_reversed anim-fade-up">
+        <div class="switchback__item-media">
+          <div class="switchback__visual switchback__visual_design">
+            <div class="design-vis">
+              <div class="design-vis__weight">
+                <span class="design-vis__num">&lt;35</span>
+                <span class="design-vis__unit">grams</span>
+              </div>
+              <div class="design-vis__badges">
+                <span class="design-vis__badge">IP54</span>
+                <span class="design-vis__badge">BLE 5.3</span>
+                <span class="design-vis__badge">USB-C</span>
+                <span class="design-vis__badge">8hr Battery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="switchback__item-content">
+          <p class="section-eyebrow">Designed to Wear</p>
+          <h3 class="switchback__item-title">Looks like premium sunglasses.<br>Not assistive tech.</h3>
+          <p class="switchback__item-desc">Titanium-blend frame engineered for all-day comfort at under 35 grams. IP54-rated for real weather resistance. Prescription lens compatible. Confidence built into every curve.</p>
+          <ul class="switchback__list">
+            <li>Titanium-blend frame</li>
+            <li>Prescription lens compatible</li>
+            <li>IP54 dust &amp; splash proof</li>
+            <li>USB-C fast charging</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== BENEFITS / INTRO CARDS ===== -->
+  <section class="intro-cards">
+    <div class="container">
+      <div class="intro-cards__header anim-fade-up">
+        <p class="section-eyebrow">Why Màntis</p>
+        <h2 class="intro-cards__title">No compromises. No cameras. No limits.</h2>
+      </div>
+      <div class="intro-cards__grid anim-fade-up">
+        <div class="intro-cards__item">
+          <div class="intro-cards__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5" opacity=".3"/><circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="1.5" opacity=".5"/><circle cx="24" cy="24" r="3" fill="currentColor"/><line x1="24" y1="6" x2="24" y2="10" stroke="currentColor" stroke-width="1.5" opacity=".3"/><line x1="24" y1="38" x2="24" y2="42" stroke="currentColor" stroke-width="1.5" opacity=".3"/><line x1="6" y1="24" x2="10" y2="24" stroke="currentColor" stroke-width="1.5" opacity=".3"/><line x1="38" y1="24" x2="42" y2="24" stroke="currentColor" stroke-width="1.5" opacity=".3"/></svg>
+          </div>
+          <h4 class="intro-cards__item-title">Total Privacy</h4>
+          <p class="intro-cards__item-desc">Zero cameras. Zero image capture. mmWave radar senses geometry, not identity.</p>
+        </div>
+        <div class="intro-cards__item">
+          <div class="intro-cards__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5" opacity=".2"/><circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="1.5" opacity=".4"/><line x1="8" y1="24" x2="40" y2="24" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="8" x2="24" y2="40" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h4 class="intro-cards__item-title">Works Everywhere</h4>
+          <p class="intro-cards__item-desc">Darkness. Sunlight. Rain. Fog. mmWave doesn't care about lighting — it just works.</p>
+        </div>
+        <div class="intro-cards__item">
+          <div class="intro-cards__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="12" y="18" width="24" height="14" rx="4" stroke="currentColor" stroke-width="1.5" opacity=".4"/><path d="M18 18v-4a6 6 0 0 1 12 0v4" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="26" r="2" fill="currentColor"/></svg>
+          </div>
+          <h4 class="intro-cards__item-title">On-Device AI</h4>
+          <p class="intro-cards__item-desc">All processing on the glasses. No cloud, no internet, no latency. Real independence.</p>
+        </div>
+        <div class="intro-cards__item">
+          <div class="intro-cards__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="16" y="10" width="16" height="28" rx="3" stroke="currentColor" stroke-width="1.5" opacity=".3"/><line x1="20" y1="32" x2="28" y2="32" stroke="currentColor" stroke-width="1.5" opacity=".5"/><path d="M22 18l2-4 2 4" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="18" x2="24" y2="26" stroke="currentColor" stroke-width="1.5" opacity=".5"/></svg>
+          </div>
+          <h4 class="intro-cards__item-title">All-Day Battery</h4>
+          <p class="intro-cards__item-desc">8 hours continuous. USB-C fast charging gets you back to full in under an hour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECS TABLE ===== -->
+  <section class="specs-section" id="specs">
+    <div class="container">
+      <div class="specs__header anim-fade-up">
+        <p class="section-eyebrow">Specifications</p>
+        <h2 class="specs__title">Technical Details</h2>
+      </div>
+      <div class="specs__table anim-fade-up">
+        <div class="specs__row"><span class="specs__key">Radar</span><span class="specs__val">60GHz FMCW mmWave, 120° FOV</span></div>
+        <div class="specs__row"><span class="specs__key">Detection Range</span><span class="specs__val">Up to 5 metres</span></div>
+        <div class="specs__row"><span class="specs__key">Audio Output</span><span class="specs__val">Bone conduction transducers, spatial audio</span></div>
+        <div class="specs__row"><span class="specs__key">Processor</span><span class="specs__val">On-device neural engine, real-time inference</span></div>
+        <div class="specs__row"><span class="specs__key">Connectivity</span><span class="specs__val">Bluetooth Low Energy 5.3</span></div>
+        <div class="specs__row"><span class="specs__key">Weight</span><span class="specs__val">&lt;35g</span></div>
+        <div class="specs__row"><span class="specs__key">Battery</span><span class="specs__val">8 hours continuous, USB-C fast charging</span></div>
+        <div class="specs__row"><span class="specs__key">Protection</span><span class="specs__val">IP54 rated (dust &amp; splash proof)</span></div>
+        <div class="specs__row"><span class="specs__key">Frame</span><span class="specs__val">Titanium-blend, prescription lens compatible</span></div>
+        <div class="specs__row"><span class="specs__key">Variants</span><span class="specs__val">Màntis (Black) · Màntis Pro (Titanium)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING / CONVERSION PANEL ===== -->
+  <section class="conversion-panel" id="pricing">
+    <div class="container">
+      <div class="conversion-panel__inner anim-fade-up">
+        <div class="conversion-panel__text">
+          <p class="section-eyebrow">Pricing</p>
+          <h2 class="conversion-panel__title">Independence has a price.<br>And it's less than you think.</h2>
+          <p class="conversion-panel__desc">Two models. One mission. Full independence.</p>
+        </div>
+        <div class="conversion-panel__cards">
+          <div class="pricing-card">
+            <span class="pricing-card__name">Màntis</span>
+            <span class="pricing-card__price">£599</span>
+            <ul class="pricing-card__features">
+              <li>Black frame</li>
+              <li>60GHz mmWave radar</li>
+              <li>Bone conduction audio</li>
+              <li>AI obstacle detection</li>
+              <li>8hr battery life</li>
+            </ul>
+            <a href="#get-started" class="dandy-button dandy-button_outline dandy-button_block">Join Waitlist</a>
+          </div>
+          <div class="pricing-card pricing-card_featured">
+            <span class="pricing-card__badge">Most Popular</span>
+            <span class="pricing-card__name">Màntis Pro</span>
+            <span class="pricing-card__price">£799</span>
+            <ul class="pricing-card__features">
+              <li>Titanium frame</li>
+              <li>Extended radar range</li>
+              <li>Premium bone conduction</li>
+              <li>Priority AI updates</li>
+              <li>10hr battery life</li>
+            </ul>
+            <a href="#get-started" class="dandy-button dandy-button_primary dandy-button_block">Join Waitlist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GET STARTED / FORM ===== -->
+  <section class="get-started" id="get-started">
+    <div class="container">
+      <div class="get-started__inner anim-fade-up">
+        <div class="get-started__text">
+          <h2 class="get-started__title">Independence<br>looks good.</h2>
+          <p class="get-started__desc">Be among the first to experience Màntis. Join the waitlist for early access, exclusive launch pricing, and development updates.</p>
+          <p class="get-started__note">No payment required. We'll notify you when Màntis is ready to ship.</p>
+        </div>
+        <div class="get-started__form-wrapper">
+          <form class="get-started__form" id="waitlistForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" placeholder="First name" required>
+              </div>
+              <div class="form-field">
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" placeholder="Last name" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field form-field_full">
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="Email address" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field form-field_full">
+                <label for="userType">I am a...</label>
+                <select id="userType">
+                  <option value="" disabled selected>Select one</option>
+                  <option value="user">Visually impaired individual</option>
+                  <option value="carer">Carer or family member</option>
+                  <option value="professional">Healthcare professional</option>
+                  <option value="organisation">Organisation / Charity</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="dandy-button dandy-button_primary dandy-button_block dandy-button_lg">Get Early Access</button>
+            <p class="form-legal">By submitting, you agree to receive updates from Màntis. You can unsubscribe at any time.</p>
+          </form>
+          <div class="get-started__success" id="formSuccess">
+            <div class="get-started__success-icon">&#10003;</div>
+            <h3>You're on the list!</h3>
+            <p>We'll be in touch when Màntis is ready. Keep an eye on your inbox for updates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">Màntis</span>
+          <p class="footer__tagline">Navigate the world.<br>Eyes open or closed.</p>
+        </div>
+        <div class="footer__col">
+          <h5 class="footer__heading">Product</h5>
+          <ul>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#specs">Specifications</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5 class="footer__heading">Company</h5>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5 class="footer__heading">Legal</h5>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Màntis Technologies Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
